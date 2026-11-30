@@ -3,14 +3,24 @@
   <head>
     <meta charset="UTF-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <link rel="icon" type="image/svg+xml" href="../assets/icons/favicon.svg" />
+    <link rel="stylesheet" href="../styles/style.css" />    
     <title>Articulos DBA</title>
   </head>
   <body>
-    <head>
-      <nav>
-        <a href="../index.html" rel="noopener noreferrer">Volver</a>
+
+    <header class="site-header">
+      <div class="site-header__logo">
+        <a href="index.html"><img src="../assets/images/logo-full.svg" alt="Logo de proENKI"/></a>
+      </div>
+      <nav class="site-header__nav" aria-label="Menú principal">
+        <a class="site-header__nav-item" href="../index.html">Home</a>
+        <a class="site-header__nav-item" href="services.html">Servicios</a>
+        <a class="site-header__nav-item" href="proyects.html">Proyectos</a>
+        <a class="site-header__nav-item" href="articles.html">Articulos</a>
+        <a class="site-header__nav-item" href="about.html">Acerda de</a>
       </nav>
-    </head>
+    </header>
 
     <main>
       <hr />
@@ -188,15 +198,37 @@
       <hr />
     </main>
 
-    <footer>
-      <nav aria-label="Redes sociales">
-        <a href="https://instagram.com" target="_blank" rel="noopener noreferrer">Instagram</a>
-        <a href="https://x.com" target="_blank" rel="noopener noreferrer">X</a>
-        <a href="https://linkedin.com" target="_blank" rel="noopener noreferrer">LinkedIn</a>
-      </nav>
+    <footer class="site-footer">
+      <div class="site-footer__top">
 
-      <p>&copy; 2026 - Todos los derechos reservados.</p>
-      <p><strong>proENKI</strong> es una marca registrada</p>
+        <nav class="site-footer__social" aria-label="Redes sociales">
+          <ul class="site-footer__social-list">
+            <li class="site-footer__social-item">
+                <a href="https://instagram.com" target="_blank" rel="noopener noreferrer" >Instagram</a>
+            </li>
+            <li class="site-footer__social-item">
+                <a href="https://x.com" target="_blank" rel="noopener noreferrer">X</a>
+            </li>
+            <li class="site-footer__social-item">
+                <a href="https://linkedin.com" target="_blank" rel="noopener noreferrer">LinkedIn</a>
+            </li>
+          </ul>
+        </nav>
+
+        <form class="site-footer__form" action="">
+          <label for="newsletter">Newsletter</label>
+          <input type="email" id="newsletter" name="correo" placeholder="ejemplo@dominio.com" required/>
+          <button type="submit">Suscribirme</button>
+        </form>
+      </div>
+
+      <br>
+
+      <div class="site-footer__bottom">
+        <p class="site-footer__bottom-item">&copy; 2026 - Todos los derechos reservados.</p>
+        <p class="site-footer__bottom-item"><strong>proENKI</strong> es una marca registrada.</p>
+      </div>
+
     </footer>
   </body>
 </html>

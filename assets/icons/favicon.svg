@@ -1,0 +1,25 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 220 240" width="220" height="240">
+  <!-- Borde superior izquierdo del escudo -->
+  <path d="M 60 44 L 18 60 C 12 95 16 125 26 152" 
+        fill="none" stroke="#f97316" stroke-width="11" stroke-linecap="butt" stroke-linejoin="miter"/>
+
+  <!-- Borde superior derecho del escudo -->
+  <path d="M 160 44 L 202 60 C 208 95 204 125 194 152" 
+        fill="none" stroke="#f97316" stroke-width="11" stroke-linecap="butt" stroke-linejoin="miter"/>
+
+  <!-- Base inferior izquierda del escudo -->
+  <path d="M 38 175 C 55 198 76 212 96 220" 
+        fill="none" stroke="#f97316" stroke-width="11" stroke-linecap="butt" stroke-linejoin="miter"/>
+
+  <!-- Base inferior derecha del escudo -->
+  <path d="M 182 175 C 165 198 144 212 124 220" 
+        fill="none" stroke="#f97316" stroke-width="11" stroke-linecap="butt" stroke-linejoin="miter"/>
+
+  <!-- Flecha superior -->
+  <path d="M 72 56 L 110 14 L 148 56 M 110 14 L 110 68" 
+        fill="none" stroke="#f97316" stroke-width="12" stroke-linecap="butt" stroke-linejoin="miter"/>
+
+  <!-- Flecha inferior / runa -->
+  <path d="M 30 166 L 110 86 L 190 166 M 110 86 L 110 228" 
+        fill="none" stroke="#f97316" stroke-width="12" stroke-linecap="butt" stroke-linejoin="miter"/>
+</svg>

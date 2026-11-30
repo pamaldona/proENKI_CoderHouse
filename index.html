@@ -1,57 +1,111 @@
-<!DOCTYPE html>
+<!doctype html>
 <html lang="es">
-<head>
-    <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
     <title>Site de proENKI</title>
-</head>
-<body>
-    <head>
-        <a href="index.html"><img src="img/logo.jpg" alt="Logo de proENKI"></a>        
-        <nav>
-            <a href="pages/services.html" rel="noopener noreferrer">Servicios</a>
-            <a href="pages/proyects.html" rel="noopener noreferrer">Proyectos</a>
-            <a href="pages/articles.html" rel="noopener noreferrer">Articulos</a>
-            <a href="pages/about.html" rel="noopener noreferrer">Acerda de</a>
-        </nav>
-    </head>
+    <link rel="icon" type="image/svg+xml" href="./assets/icons/favicon.svg" />
+    <link rel="stylesheet" href="./styles/style.css" />
+  </head>
+
+  <body>
+    <header class="site-header">
+      <div class="site-header__logo">
+        <a href="index.html"><img src="./assets/images/logo-full.svg" alt="Logo de proENKI"/></a>
+      </div>
+      <nav class="site-header__nav" aria-label="Menú principal">
+        <a class="site-header__nav-item" href="index.html">Home</a>
+        <a class="site-header__nav-item" href="pages/services.html">Servicios</a>
+        <a class="site-header__nav-item" href="pages/proyects.html">Proyectos</a>
+        <a class="site-header__nav-item" href="pages/articles.html">Articulos</a>
+        <a class="site-header__nav-item" href="pages/about.html">Acerda de</a>
+      </nav>
+    </header>
 
     <main>
-	    <hr>
-        <h1>Proyecto ENKI</h1>
+      <hr/>
+      <section class="hero-intro">
+        <h1 class="hero-intro__title">Proyecto ENKI</h1>
+        <p class="hero-intro__description">
+          Somos un espacio especializado en el mundo de las bases de datos,
+          dedicado a compartir conocimiento técnico, scripts listos para usar y
+          herramientas propias para optimizar su administración y configuración.
+          Respaldados por más de 14 años de experiencia práctica en entornos
+          críticos con <strong>Oracle</strong> y <strong>SQL Server</strong>,
+          ofrecemos soluciones probadas en estrategias de respaldo (backup),
+          replicación de datos, planes de recuperación ante desastres (DRP) y
+          arquitecturas de alta disponibilidad con pérdida cero de datos (<em
+            >Zero Data Loss</em
+          >).
+        </p>
+      </section>
 
-        <p>Un sitio dedicado al mundo de las bases de datos donde compartimos conocimientos, scripts, y desarrollo de herramientas para la administración y configuración de bases de datos.</p>
+      <section class="db-engines">
+        <h2>Motores y versiones con los que trabajamos</h2>
 
-		<ul>
-		    <li>Oracle Database 10g</li>
-			<li>Oracle Database 11g</li>
-			<li>Oracle Database 12c</li>
-			<li>Oracle Database 19c</li>
-			<li>Oracle Database 23ai</li>
-			<li>Oracle Database 26ai</li>
-		</ul>
+        <div class="engines-grid">
+          <!-- Bloque Oracle -->
+          <article class="engine-card">
+            <h3>Oracle Database</h3>
+            <div class="version-tags">
+              <span>10g</span>
+              <span>11g</span>
+              <span>12c</span>
+              <span>19c</span>
+              <span class="highlight">23ai</span>
+              <span class="highlight">26ai</span>
+            </div>
+          </article>
 
-		<ul>
-		    <li>SQL Server 2005</li>
-			<li>SQL Server 2008</li>
-			<li>SQL Server 2012</li>
-			<li>SQL Server 2016</li>
-			<li>SQL Server 2022</li>
-			<li>SQL Server 2025</li>
-		</ul>
+          <!-- Bloque SQL Server -->
+          <article class="engine-card">
+            <h3>Microsoft SQL Server</h3>
+            <div class="version-tags">
+              <span>2005</span>
+              <span>2008</span>
+              <span>2012</span>
+              <span>2016</span>
+              <span>2022</span>
+              <span class="highlight">2025</span>
+            </div>
+          </article>
+        </div>
+      </section>
 
-        <hr> 
+      <hr/>
     </main>
 
-    <footer>
-      <nav aria-label="Redes sociales">
-        <a href="https://instagram.com" target="_blank" rel="noopener noreferrer">Instagram</a>
-        <a href="https://x.com" target="_blank" rel="noopener noreferrer">X</a>
-        <a href="https://linkedin.com" target="_blank" rel="noopener noreferrer">LinkedIn</a>
-      </nav>
+    <footer class="site-footer">
+      <div class="site-footer__top">
 
-      <p>&copy; 2026 - Todos los derechos reservados.</p>
-      <p><strong>proENKI</strong> es una marca registrada</p>
+        <nav class="site-footer__social" aria-label="Redes sociales">
+          <ul class="site-footer__social-list">
+            <li class="site-footer__social-item">
+                <a href="https://instagram.com" target="_blank" rel="noopener noreferrer" >Instagram</a>
+            </li>
+            <li class="site-footer__social-item">
+                <a href="https://x.com" target="_blank" rel="noopener noreferrer">X</a>
+            </li>
+            <li class="site-footer__social-item">
+                <a href="https://linkedin.com" target="_blank" rel="noopener noreferrer">LinkedIn</a>
+            </li>
+          </ul>
+        </nav>
+
+        <form class="site-footer__form" action="">
+          <label for="newsletter">Newsletter</label>
+          <input type="email" id="newsletter" name="correo" placeholder="ejemplo@dominio.com" required/>
+          <button type="submit">Suscribirme</button>
+        </form>
+      </div>
+
+      <br>
+
+      <div class="site-footer__bottom">
+        <p class="site-footer__bottom-item">&copy; 2026 - Todos los derechos reservados.</p>
+        <p class="site-footer__bottom-item"><strong>proENKI</strong> es una marca registrada.</p>
+      </div>
+
     </footer>
-</body>
+  </body>
 </html>
