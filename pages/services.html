@@ -4,13 +4,15 @@
     <meta charset="UTF-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1.0" />
     <link rel="icon" type="image/svg+xml" href="../assets/icons/favicon.svg" />
-    <link rel="stylesheet" href="../styles/style.css" />    
+    <link rel="stylesheet" href="../styles/style.css" />
     <title>Servicios DBA</title>
   </head>
   <body>
     <header class="site-header">
       <div class="site-header__logo">
-        <a href="index.html"><img src="../assets/images/logo-full.svg" alt="Logo de proENKI"/></a>
+        <a href="../index.html"
+          ><img src="../assets/images/logo-full.svg" alt="Logo de proENKI"
+        /></a>
       </div>
       <nav class="site-header__nav" aria-label="Menú principal">
         <a class="site-header__nav-item" href="../index.html">Home</a>
@@ -21,93 +23,123 @@
       </nav>
     </header>
 
-    <main>
-      <hr />
-      <h1>Servicios DBA</h1>
-      <p>
-        Todos nuestros servicios son compatibles con Oracle 10g, SQL Server 2005
-        y versiones posteriores.
-      </p>
+    <main class="services-page">
+      <section class="services-intro">
+        <hr class="divider" />
+        <h1 class="services-intro__title">Servicios DBA</h1>
+        <p class="services-intro__description">
+            Ofrecemos soporte integral y compatibilidad garantizada para entornos
+            <strong>Oracle Database (desde 10g)</strong> y <strong>SQL Server (desde 2005)</strong>
+            hasta sus versiones más recientes.
+        </p>
+      </section>
 
-      <section id="servicios-instalacion-ora">
-        <h2>Instalación y configuración Oracle</h2>
-        <p>
+      <!-- <div class="services-grid"> -->
+      <!-- Oracle -->  
+      <section id="oracle-installation" class="service-card">
+        <h2 class="service-card__title">Instalación y configuración Oracle</h2>
+        <p class="service-card__description">
           Instalación y configuración del software de base de datos bajo los
           mejores estándares de la industria.
         </p>
-
-        <ul>
-          <li>Motores de base</li>
-          <li>Real Application Clusters</li>
-          <li>Golden Gate</li>
-          <li>DataGuard</li>
+        <ul class="service-card__list">
+          <li class="service-card__item">Motores de base</li>
+          <li class="service-card__item">Real Application Clusters</li>
+          <li class="service-card__item">Golden Gate</li>
+          <li class="service-card__item">DataGuard</li>
         </ul>
       </section>
 
-      <section id="servicios-instalacion-sql">
-        <h2>Instalación y configuración SQL Server</h2>
-        <p>
+      <!-- SQL Server -->
+      <section id="sqlserver-installation" class="service-card">
+        <h2 class="service-card__title">Instalación y configuración SQL Server</h2>
+        <p class="service-card__description">
           Instalación y configuración del software de base de datos bajo los
           mejores estándares de la industria.
         </p>
-
-        <ul>
-          <li>Motores de base</li>
-          <li>AlwaysOn</li>
-          <li>Replicacion Todos los tipos</li>
+        <ul class="service-card__list">
+          <li class="service-card__item">Motores de base</li>
+          <li class="service-card__item">AlwaysOn</li>
+          <li class="service-card__item">Replicacion Todos los tipos</li>
         </ul>
       </section>
 
-      <section id="servicio-monitoreo-all">
-        <h2>Monitoreo y Mantenimiento</h2>
-        <p>Monitoreo y mantenimiento correctivo y proactivo</p>
-      </section>
-
-      <section id="servicio-backup-all">
-        <h2>Backup & Restore - Plan de Recuperación ante Desastres</h2>
-        <p>Configuración y armado de backup y restore de bases</p>
-
-        <ul>
-          <li>Backup full</li>
-          <li>Backup diferencial</li>
-          <li>DRP - Disaster Recovery Plan</li>
+      <!-- Monitoring -->
+      <section id="database-monitoring" class="service-card">
+        <h2 class="service-card__title">Monitoreo y Mantenimiento</h2>
+        <p class="service-card__description">
+            Monitoreo y mantenimiento correctivo y proactivo
+        </p>
+      </section>  
+      
+      <!-- Backup & DRP -->
+      <section id="backup-disaster-recovery" class="service-card">
+        <h2 class="service-card__title">Backup &amp; Restore - Plan de Recuperación ante Desastres</h2>
+        <p class="service-card__description">
+            Configuración y armado de backup y restore de bases.
+        </p>
+        <ul class="service-card__list">
+          <li class="service-card__item">Backup full</li>
+          <li class="service-card__item">Backup diferencial</li>
+          <li class="service-card__item">DRP - Disaster Recovery Plan</li>
         </ul>
       </section>
+      <!-- </div> -->
 
-      <hr />
+      <hr class="divider" />
     </main>
 
     <footer class="site-footer">
       <div class="site-footer__top">
-
         <nav class="site-footer__social" aria-label="Redes sociales">
           <ul class="site-footer__social-list">
             <li class="site-footer__social-item">
-                <a href="https://instagram.com" target="_blank" rel="noopener noreferrer" >Instagram</a>
+              <a
+                href="https://instagram.com"
+                target="_blank"
+                rel="noopener noreferrer"
+                >Instagram</a
+              >
             </li>
             <li class="site-footer__social-item">
-                <a href="https://x.com" target="_blank" rel="noopener noreferrer">X</a>
+              <a href="https://x.com" target="_blank" rel="noopener noreferrer"
+                >X</a
+              >
             </li>
             <li class="site-footer__social-item">
-                <a href="https://linkedin.com" target="_blank" rel="noopener noreferrer">LinkedIn</a>
+              <a
+                href="https://linkedin.com"
+                target="_blank"
+                rel="noopener noreferrer"
+                >LinkedIn</a
+              >
             </li>
           </ul>
         </nav>
 
-        <form class="site-footer__form" action="">
+        <form class="site-footer__form" action>
           <label for="newsletter">Newsletter</label>
-          <input type="email" id="newsletter" name="correo" placeholder="ejemplo@dominio.com" required/>
+          <input
+            type="email"
+            id="newsletter"
+            name="correo"
+            placeholder="ejemplo@dominio.com"
+            required
+          />
           <button type="submit">Suscribirme</button>
         </form>
       </div>
 
-      <br>
+      <br />
 
       <div class="site-footer__bottom">
-        <p class="site-footer__bottom-item">&copy; 2026 - Todos los derechos reservados.</p>
-        <p class="site-footer__bottom-item"><strong>proENKI</strong> es una marca registrada.</p>
+        <p class="site-footer__bottom-item">
+          &copy; 2026 - Todos los derechos reservados.
+        </p>
+        <p class="site-footer__bottom-item">
+          <strong>proENKI</strong> es una marca registrada.
+        </p>
       </div>
-
     </footer>
   </body>
 </html>

@@ -4,13 +4,13 @@
     <meta charset="UTF-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1.0" />
     <link rel="icon" type="image/svg+xml" href="../assets/icons/favicon.svg" />
-    <link rel="stylesheet" href="../styles/style.css" />    
+    <link rel="stylesheet" href="../styles/style.css" />
     <title>Acerca de</title>
   </head>
   <body>
     <header class="site-header">
       <div class="site-header__logo">
-        <a href="index.html"><img src="../assets/images/logo-full.svg" alt="Logo de proENKI"/></a>
+        <a href="../index.html"><img src="../assets/images/logo-full.svg" alt="Logo de proENKI"/></a>
       </div>
       <nav class="site-header__nav" aria-label="Menú principal">
         <a class="site-header__nav-item" href="../index.html">Home</a>
@@ -21,23 +21,67 @@
       </nav>
     </header>
 
-    <main>
-      <hr />
+    <main class="about-page">
+      <hr class="divider" />
 
-      <h1>Pablo Ariel Maldonado</h1>
-      <p>DBA Oracle y SQL Server con +14 años de experiencia</p>
+      <div class="about-profile__intro">
+        <h1 class="about-profile__title">Pablo Ariel Maldonado</h1>
+        <p class="about-profile__text">
+          Soy <strong>DBA Senior</strong> especializado en
+          <strong>Oracle</strong> y <strong>SQL Server</strong>, con más de 14
+          años de trayectoria gestionando infraestructuras de misión crítica de
+          alto rendimiento. A lo largo de mi carrera me he enfocado en
+          garantizar la continuidad operativa mediante arquitecturas de alta
+          disponibilidad (<em>Zero Data Loss</em>), replicación de datos,
+          esquemas robustos de respaldo (<em>Backup &amp; Restore</em>),
+          seguridad y planes de recuperación ante desastres
+          (<strong>DRP</strong>). Fruto de esta experiencia nace
+          <strong>proENKI</strong>, una plataforma creada para devolver valor a
+          la comunidad técnica a través de guías prácticas, scripts listos para
+          implementar y herramientas de automatización.
+        </p>
+      </div>
 
-      <section id="">
-        <h2>Experiencia</h2>
-        <ul>
-          <li>Instalación y configuración de motores</li>
-          <li>Backup & Restore</li>
-          <li>DRP - Disaster Recovery Plan</li>
-          <li>Analisis y performace</li>
-          <li>Seguridad</li>
+      <section class="about-profile__experience">
+        <h2 class="about-profile__section-title">Experiencia</h2>
+        <ul class="about-profile__list">
+          <li class="about-profile__item">
+            Instalación, configuración y parches de motores (Oracle y SQL
+            Server)
+          </li>
+          <li class="about-profile__item">
+            Alta disponibilidad (Oracle RAC, Data Guard, Always On Availability
+            Groups)
+          </li>
+          <li class="about-profile__item">
+            Replicación de datos en tiempo real y arquitecturas Zero Data Loss
+          </li>
+          <li class="about-profile__item">
+            Estrategias avanzadas de Backup &amp; Restore (RMAN y planes de
+            mantenimiento)
+          </li>
+          <li class="about-profile__item">
+            Diseño y pruebas de DRP (Disaster Recovery Plan)
+          </li>
+          <li class="about-profile__item">
+            Análisis de rendimiento, tuning de consultas y optimización de
+            instancias
+          </li>
+          <li class="about-profile__item">
+            Migración y actualización (upgrades) de bases de datos en entornos
+            críticos
+          </li>
+          <li class="about-profile__item">
+            Seguridad, auditoría, control de accesos y endurecimiento
+            (hardening)
+          </li>
+          <li class="about-profile__item">
+            Automatización de tareas y monitoreo mediante scripts personalizados
+          </li>
         </ul>
       </section>
-      <hr />
+
+      <hr class="divider" />
     </main>
 
     <footer class="site-footer">

@@ -4,14 +4,15 @@
     <meta charset="UTF-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1.0" />
     <link rel="icon" type="image/svg+xml" href="../assets/icons/favicon.svg" />
-    <link rel="stylesheet" href="../styles/style.css" />    
+    <link rel="stylesheet" href="../styles/style.css" />
     <title>Articulos DBA</title>
   </head>
   <body>
-
     <header class="site-header">
       <div class="site-header__logo">
-        <a href="index.html"><img src="../assets/images/logo-full.svg" alt="Logo de proENKI"/></a>
+        <a href="../index.html"
+          ><img src="../assets/images/logo-full.svg" alt="Logo de proENKI"
+        /></a>
       </div>
       <nav class="site-header__nav" aria-label="Menú principal">
         <a class="site-header__nav-item" href="../index.html">Home</a>
@@ -22,213 +23,253 @@
       </nav>
     </header>
 
-    <main>
-      <hr />
-      <h1>Acticulos y novedades del mundo DBA</h1>
+    <main class="articles-page">
+      <hr class="divider" />
 
-      <section id="articulo-1" class="articulos">
-        <h2>Oracle 23ai</h2>
-        <article>
-          <h3>Lo nuevo de Oracle 23ai</h3>
-          <p>
-            <strong>Oracle Database 23ai</strong> marcó el inicio de la
-            integración nativa de inteligencia artificial en Oracle, facilitando
-            el desarrollo moderno con datos vectoriales, JSON y grafos.
-          </p>
-          <ul>
-            <li>
-              <strong>AI Vector Search:</strong> Introducción del tipo de dato
-              <code>VECTOR</code> para búsquedas semánticas y sistemas RAG.
-            </li>
-            <li>
-              <strong>JSON Relational Duality:</strong> Vistas que permiten leer
-              y escribir los mismos datos tanto en formato JSON como relacional.
-            </li>
-            <li>
-              <strong>Property Graphs (SQL/PGQ):</strong> Consultas de grafos de
-              propiedades directamente usando sintaxis SQL estándar.
-            </li>
-            <li>
-              <strong>Productividad y seguridad:</strong> Tipo de dato
-              <code>BOOLEAN</code>, <code>SELECT</code> sin cláusula
-              <code>FROM</code>, <code>True Cache</code> y
-              <code>SQL Firewall</code> integrado.
-            </li>
-          </ul>
-        </article>
-      </section>
+      <header class="articles-intro">
+        <h1 class="articles-intro__title">
+          Artículos y novedades del mundo DBA
+        </h1>
+      </header>
 
-      <section id="articulo-2" class="articulos">
-        <h2>Oracle 26ai</h2>
-        <article>
-          <h3>Lo nuevo de Oracle 26ai</h3>
-          <p>
-            <strong>Oracle AI Database 26ai</strong> es la versión de soporte a
-            largo plazo (LTS) diseñada para integrar inteligencia artificial
-            directamente en el motor de datos, tanto en la nube como en entornos
-            locales.
-          </p>
-          <ul>
-            <li>
-              <strong>AI Vector Search:</strong> Búsqueda por similitud y
-              consultas híbridas que combinan vectores, texto y datos
-              relacionales.
-            </li>
-            <li>
-              <strong>Select AI y Agentes:</strong> Consultas en lenguaje
-              natural y creación de agentes de IA dentro de la base de datos.
-            </li>
-            <li>
-              <strong>JSON Relational Duality:</strong> Flexibilidad para
-              trabajar con los mismos datos como documentos JSON o tablas
-              relacionales.
-            </li>
-            <li>
-              <strong>Mejoras en SQL y seguridad:</strong> Soporte nativo para
-              tipo <code>BOOLEAN</code>, <code>True Cache</code> para lecturas
-              rápidas y cifrado post-cuántico.
-            </li>
-          </ul>
-        </article>
-      </section>
+      <div class="articles-list">
+        <!-- Artículo 1: Oracle 23ai -->
+        <section id="article-1" class="article-card">
+          <h2 class="article-card__category">Oracle 23ai</h2>
+          <article class="article-card__body">
+            <h3 class="article-card__title">Lo nuevo de Oracle 23ai</h3>
+            <p class="article-card__summary">
+              <strong>Oracle Database 23ai</strong> marcó el inicio de la
+              integración nativa de inteligencia artificial en Oracle,
+              facilitando el desarrollo moderno con datos vectoriales, JSON y
+              grafos.
+            </p>
+            <ul class="article-card__list">
+              <li class="article-card__item">
+                <strong>AI Vector Search:</strong> Introducción del tipo de dato
+                <code>VECTOR</code> para búsquedas semánticas y sistemas RAG.
+              </li>
+              <li class="article-card__item">
+                <strong>JSON Relational Duality:</strong> Vistas que permiten
+                leer y escribir los mismos datos tanto en formato JSON como
+                relacional.
+              </li>
+              <li class="article-card__item">
+                <strong>Property Graphs (SQL/PGQ):</strong> Consultas de grafos
+                de propiedades directamente usando sintaxis SQL estándar.
+              </li>
+              <li class="article-card__item">
+                <strong>Productividad y seguridad:</strong> Tipo de dato
+                <code>BOOLEAN</code>, <code>SELECT</code> sin cláusula
+                <code>FROM</code>, <code>True Cache</code> y
+                <code>SQL Firewall</code> integrado.
+              </li>
+            </ul>
+          </article>
+        </section>
 
-      <section id="articulo-3" class="articulos">
-        <h2>SQL Server 2025</h2>
-        <article>
-          <h3>Lo nuevo de SQL Server 2025</h3>
-          <p>
-            <strong>SQL Server 2025</strong> integra inteligencia artificial
-            nativa en el motor relacional de Microsoft, mejorando el desarrollo
-            moderno, la analítica en tiempo real y el rendimiento empresarial.
-          </p>
-          <ul>
-            <li>
-              <strong>Vectores e IA nativa:</strong> Tipo de dato
-              <code>VECTOR</code> con índices DiskANN para búsquedas semánticas
-              y conexión directa a modelos externos desde T-SQL.
-            </li>
-            <li>
-              <strong>T-SQL moderno:</strong> Soporte nativo para expresiones
-              regulares (RegEx), tipo de dato <code>JSON</code> con indexación y
-              llamadas a APIs REST.
-            </li>
-            <li>
-              <strong>Analítica en tiempo real:</strong> Replicación directa
-              hacia Microsoft Fabric (Fabric Mirroring) y transmisión de eventos
-              con Change Event Streaming.
-            </li>
-            <li>
-              <strong>Rendimiento y ediciones:</strong> Bloqueo optimizado,
-              compresión <code>ZSTD</code> para backups y mayor capacidad en
-              Standard Edition (hasta 32 núcleos y 256 GB de RAM).
-            </li>
-          </ul>
-        </article>
-      </section>
+        <!-- Artículo 2: Oracle 26ai -->
+        <section id="article-2" class="article-card">
+          <h2 class="article-card__category">Oracle 26ai</h2>
+          <article class="article-card__body">
+            <h3 class="article-card__title">Lo nuevo de Oracle 26ai</h3>
+            <p class="article-card__summary">
+              <strong>Oracle AI Database 26ai</strong> es la versión de soporte
+              a largo plazo (LTS) diseñada para integrar inteligencia artificial
+              directamente en el motor de datos, tanto en la nube como en
+              entornos locales.
+            </p>
+            <ul class="article-card__list">
+              <li class="article-card__item">
+                <strong>AI Vector Search:</strong> Búsqueda por similitud y
+                consultas híbridas que combinan vectores, texto y datos
+                relacionales.
+              </li>
+              <li class="article-card__item">
+                <strong>Select AI y Agentes:</strong> Consultas en lenguaje
+                natural y creación de agentes de IA dentro de la base de datos.
+              </li>
+              <li class="article-card__item">
+                <strong>JSON Relational Duality:</strong> Flexibilidad para
+                trabajar con los mismos datos como documentos JSON o tablas
+                relacionales.
+              </li>
+              <li class="article-card__item">
+                <strong>Mejoras en SQL y seguridad:</strong> Soporte nativo para
+                tipo <code>BOOLEAN</code>, <code>True Cache</code> para lecturas
+                rápidas y cifrado post-cuántico.
+              </li>
+            </ul>
+          </article>
+        </section>
 
-      <section id="articulo-4" class="articulos">
-        <h2>SQL Server 2022</h2>
-        <article>
-          <h3>Lo nuevo de SQL Server 2022</h3>
-          <p>
-            <strong>SQL Server 2022</strong> es la versión más conectada con la
-            nube de Microsoft, diseñada para integrar servicios de Azure,
-            mejorar la inteligencia de consultas y reforzar la seguridad de los
-            datos.
-          </p>
-          <ul>
-            <li>
-              <strong>Conexión con Azure:</strong> Recuperación ante desastres
-              con Azure SQL Managed Instance, analítica casi en tiempo real con
-              Azure Synapse Link y gobierno de datos con Microsoft Purview.
-            </li>
-            <li>
-              <strong>Query Store e inteligencia:</strong> Query Store
-              habilitado por defecto y optimización inteligente de planes de
-              ejecución sensibles a parámetros (PSP).
-            </li>
-            <li>
-              <strong>Seguridad con Ledger:</strong> Funcionalidad de libro
-              mayor inmutable que permite verificar criptográficamente la
-              integridad de los datos contra manipulaciones.
-            </li>
-            <li>
-              <strong>Virtualización y T-SQL:</strong> Soporte para
-              almacenamiento compatible con S3 mediante PolyBase y nuevas
-              funciones T-SQL para JSON y series temporales.
-            </li>
-          </ul>
-        </article>
-      </section>
-      <section id="articulo-5" class="articulos">
-        <h2>Oracle Key Vault 21.15</h2>
-        <article>
-          <h3>Lo nuevo de Oracle Key Vault 21.15</h3>
-          <p>
-            <strong>Oracle Key Vault 21.15</strong> es una actualización
-            enfocada en reforzar la seguridad, estabilidad y mantenimiento de
-            toda la pila tecnológica que protege claves maestras TDE, wallets,
-            certificados y secretos empresariales.
-          </p>
-          <ul>
-            <li>
-              <strong>Parches críticos de seguridad:</strong> Incorpora las
-              correcciones del Critical Patch Update (CPU) de julio de 2026
-              tanto para el appliance servidor como para el software de
-              endpoints.
-            </li>
-            <li>
-              <strong>Base de datos embebida actualizada:</strong> Actualiza el
-              motor interno de Oracle Database al Release Update
-              <code>19.32</code> para mejorar la protección y el rendimiento.
-            </li>
-            <li>
-              <strong>Componentes integrados al día:</strong> Incluye
-              actualizaciones de seguridad y estabilidad para Oracle APEX, ORDS,
-              Oracle Java SE y Oracle GoldenGate.
-            </li>
-            <li>
-              <strong>Sistema operativo reforzado:</strong> Aplica parches de
-              seguridad sobre Oracle Linux 8.10 y mejoras generales de
-              fiabilidad en la plataforma.
-            </li>
-          </ul>
-        </article>
-      </section>
-      <hr />
+        <!-- Artículo 3: SQL Server 2025 -->
+        <section id="article-3" class="article-card">
+          <h2 class="article-card__category">SQL Server 2025</h2>
+          <article class="article-card__body">
+            <h3 class="article-card__title">Lo nuevo de SQL Server 2025</h3>
+            <p class="article-card__summary">
+              <strong>SQL Server 2025</strong> integra inteligencia artificial
+              nativa en el motor relacional de Microsoft, mejorando el
+              desarrollo moderno, la analítica en tiempo real y el rendimiento
+              empresarial.
+            </p>
+            <ul class="article-card__list">
+              <li class="article-card__item">
+                <strong>Vectores e IA nativa:</strong> Tipo de dato
+                <code>VECTOR</code> con índices DiskANN para búsquedas
+                semánticas y conexión directa a modelos externos desde T-SQL.
+              </li>
+              <li class="article-card__item">
+                <strong>T-SQL moderno:</strong> Soporte nativo para expresiones
+                regulares (RegEx), tipo de dato <code>JSON</code> con indexación
+                y llamadas a APIs REST.
+              </li>
+              <li class="article-card__item">
+                <strong>Analítica en tiempo real:</strong> Replicación directa
+                hacia Microsoft Fabric (Fabric Mirroring) y transmisión de
+                eventos con Change Event Streaming.
+              </li>
+              <li class="article-card__item">
+                <strong>Rendimiento y ediciones:</strong> Bloqueo optimizado,
+                compresión <code>ZSTD</code> para backups y mayor capacidad en
+                Standard Edition (hasta 32 núcleos y 256 GB de RAM).
+              </li>
+            </ul>
+          </article>
+        </section>
+
+        <!-- Artículo 4: SQL Server 2022 -->
+        <section id="article-4" class="article-card">
+          <h2 class="article-card__category">SQL Server 2022</h2>
+          <article class="article-card__body">
+            <h3 class="article-card__title">Lo nuevo de SQL Server 2022</h3>
+            <p class="article-card__summary">
+              <strong>SQL Server 2022</strong> es la versión más conectada con
+              la nube de Microsoft, diseñada para integrar servicios de Azure,
+              mejorar la inteligencia de consultas y reforzar la seguridad de
+              los datos.
+            </p>
+            <ul class="article-card__list">
+              <li class="article-card__item">
+                <strong>Conexión con Azure:</strong> Recuperación ante desastres
+                con Azure SQL Managed Instance, analítica casi en tiempo real
+                con Azure Synapse Link y gobierno de datos con Microsoft
+                Purview.
+              </li>
+              <li class="article-card__item">
+                <strong>Query Store e inteligencia:</strong> Query Store
+                habilitado por defecto y optimización inteligente de planes de
+                ejecución sensibles a parámetros (PSP).
+              </li>
+              <li class="article-card__item">
+                <strong>Seguridad con Ledger:</strong> Funcionalidad de libro
+                mayor inmutable que permite verificar criptográficamente la
+                integridad de los datos contra manipulaciones.
+              </li>
+              <li class="article-card__item">
+                <strong>Virtualización y T-SQL:</strong> Soporte para
+                almacenamiento compatible con S3 mediante PolyBase y nuevas
+                funciones T-SQL para JSON y series temporales.
+              </li>
+            </ul>
+          </article>
+        </section>
+
+        <!-- Artículo 5: Oracle Key Vault 21.15 -->
+        <section id="article-5" class="article-card">
+          <h2 class="article-card__category">Oracle Key Vault 21.15</h2>
+          <article class="article-card__body">
+            <h3 class="article-card__title">
+              Lo nuevo de Oracle Key Vault 21.15
+            </h3>
+            <p class="article-card__summary">
+              <strong>Oracle Key Vault 21.15</strong> es una actualización
+              enfocada en reforzar la seguridad, estabilidad y mantenimiento de
+              toda la pila tecnológica que protege claves maestras TDE, wallets,
+              certificados y secretos empresariales.
+            </p>
+            <ul class="article-card__list">
+              <li class="article-card__item">
+                <strong>Parches críticos de seguridad:</strong> Incorpora las
+                correcciones del Critical Patch Update (CPU) de julio de 2026
+                tanto para el appliance servidor como para el software de
+                endpoints.
+              </li>
+              <li class="article-card__item">
+                <strong>Base de datos embebida actualizada:</strong> Actualiza
+                el motor interno de Oracle Database al Release Update
+                <code>19.32</code> para mejorar la protección y el rendimiento.
+              </li>
+              <li class="article-card__item">
+                <strong>Componentes integrados al día:</strong> Incluye
+                actualizaciones de seguridad y estabilidad para Oracle APEX,
+                ORDS, Oracle Java SE y Oracle GoldenGate.
+              </li>
+              <li class="article-card__item">
+                <strong>Sistema operativo reforzado:</strong> Aplica parches de
+                seguridad sobre Oracle Linux 8.10 y mejoras generales de
+                fiabilidad en la plataforma.
+              </li>
+            </ul>
+          </article>
+        </section>
+      </div>
+
+      <hr class="divider" />
     </main>
 
     <footer class="site-footer">
       <div class="site-footer__top">
-
         <nav class="site-footer__social" aria-label="Redes sociales">
           <ul class="site-footer__social-list">
             <li class="site-footer__social-item">
-                <a href="https://instagram.com" target="_blank" rel="noopener noreferrer" >Instagram</a>
+              <a
+                href="https://instagram.com"
+                target="_blank"
+                rel="noopener noreferrer"
+                >Instagram</a
+              >
             </li>
             <li class="site-footer__social-item">
-                <a href="https://x.com" target="_blank" rel="noopener noreferrer">X</a>
+              <a href="https://x.com" target="_blank" rel="noopener noreferrer"
+                >X</a
+              >
             </li>
             <li class="site-footer__social-item">
-                <a href="https://linkedin.com" target="_blank" rel="noopener noreferrer">LinkedIn</a>
+              <a
+                href="https://linkedin.com"
+                target="_blank"
+                rel="noopener noreferrer"
+                >LinkedIn</a
+              >
             </li>
           </ul>
         </nav>
 
-        <form class="site-footer__form" action="">
+        <form class="site-footer__form" action>
           <label for="newsletter">Newsletter</label>
-          <input type="email" id="newsletter" name="correo" placeholder="ejemplo@dominio.com" required/>
+          <input
+            type="email"
+            id="newsletter"
+            name="correo"
+            placeholder="ejemplo@dominio.com"
+            required
+          />
           <button type="submit">Suscribirme</button>
         </form>
       </div>
 
-      <br>
+      <br />
 
       <div class="site-footer__bottom">
-        <p class="site-footer__bottom-item">&copy; 2026 - Todos los derechos reservados.</p>
-        <p class="site-footer__bottom-item"><strong>proENKI</strong> es una marca registrada.</p>
+        <p class="site-footer__bottom-item">
+          &copy; 2026 - Todos los derechos reservados.
+        </p>
+        <p class="site-footer__bottom-item">
+          <strong>proENKI</strong> es una marca registrada.
+        </p>
       </div>
-
     </footer>
   </body>
 </html>
