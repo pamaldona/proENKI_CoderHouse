@@ -73,7 +73,83 @@ p {
 
 /*
  *
- * MAIN
+ * HEADER
+ *
+*/
+
+.site-header{
+    
+    background-color: #EAE9DA;
+}
+.site-header__nav-item{
+    color: #4C3C4E;
+}
+.site-header__nav-item:hover{
+    color: #3121B3;
+}
+main{
+    background-color: #FCFAE9;
+}
+
+/*
+ *
+ * FOOTER
+ *
+*/
+.site-footer{
+    background-color: #EAE9DA;
+}
+.site-footer__top {
+    display: flex;
+    justify-content: space-between;
+    /* Empuja el form del nav a los extremos */
+    align-items: center;
+    /* centra los elementos */
+}
+
+.site-footer__social {
+    display: flex;
+    justify-content: left;
+    flex: 1;
+}
+
+.site-footer__social-list {
+    display: flex;
+    list-style: none;
+    margin: 0;
+    padding: 0;
+    gap: 1.6rem;
+}
+
+.site-footer__social-item a {
+    text-decoration: none;
+    margin: 0 10px;
+}
+.site-footer__social-icon {
+    margin-top: 0.8rem;
+    width: 32px;
+    height: 32px;
+}
+
+.site-footer__bottom {
+    text-align: center;
+}
+
+.site-footer__form-submit {
+    background-color: #ABA167;
+    border-style: solid;
+    border-radius: 0.4rem;
+    cursor: pointer;
+    padding: 0.4rem;
+}
+.site-footer__form-submit:hover{
+    color: #3121B3;
+}
+
+
+/*
+ *
+ * MOTORES
  *
 */
 
@@ -123,43 +199,6 @@ p {
 
 /*
  *
- * FOOTER
- *
-*/
-
-.site-footer__top {
-    display: flex;
-    justify-content: space-between;
-    /* Empuja el form del nav a los extremos */
-    align-items: center;
-    /* centra los elementos */
-}
-
-.site-footer__social {
-    display: flex;
-    justify-content: left;
-    flex: 1;
-}
-
-.site-footer__social-list {
-    display: flex;
-    list-style: none;
-    margin: 0;
-    padding: 0;
-
-}
-
-.site-footer__social-item a {
-    text-decoration: none;
-    margin: 0 10px;
-}
-
-.site-footer__bottom {
-    text-align: center;
-}
-
-/*
- *
  * ARTICULOS
  *
 */
@@ -172,8 +211,78 @@ p {
   border-radius: 0.4rem;
 }
 
-/*
+
 .article-card {
-  background-color: #334155;
+  margin-top: 0.4rem;
+  padding: 0.4rem;
+  border-radius: 0.4rem;
+  border-style: solid;
+  border-color: #4C3C4E;
+  background-color: #f8fafc;
 }
+
+/*
+ *
+ * PROYECTOS
+ *
 */
+.dba-tools {
+    margin-top: 2rem;
+}
+.tools-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+    gap: 1.5rem;
+    margin-top: 1rem;
+}
+
+.tool-card {
+    border: 1px solid #e2e8f0;
+    border-radius: 8px;
+    padding: 1.25rem;
+    background-color: #f8fafc;
+}
+
+.tool-card h3 {
+    margin: 0 0 1rem 0;
+    color: #0f172a;
+}
+
+.version-tags {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 0.5rem;
+}
+
+
+
+/*
+ *
+ * NOSOTROS
+ *
+*/
+
+.about-profile__text {
+  padding: 0.4rem;
+  text-align: justify;
+  hyphens: auto;
+}
+
+/*
+ *
+ * SERVICIOS
+ *
+*/
+.service-card {
+    border: 1px solid #e2e8f0;
+    border-radius: 8px;
+    padding: 1.25rem;
+    margin: 0.4rem;
+    background-color: #f8fafc;
+}
+
+.service-card h3 {
+    margin: 0 0 1rem 0;
+    color: #0f172a;
+}
+
