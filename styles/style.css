@@ -21,37 +21,46 @@
  * }
 */
 
+* {
+  box-sizing: border-box;
+}
+
+img {
+  max-width: 100%;
+  height: auto;
+}
+
 html {
     font-family: "Inter", "JetBrains Mono", sans-serif;
-    font-size: 62.5%; /* 1rem = 10px */
+    font-size: 62.5%;
 }
 
 body {
-  font-size: 1.6rem; /* 16px para lectura general */
+  font-size: 1.6rem;
   line-height: 1.6;
 }
 
 h1 {
   font-size: 4rem;
-  font-weight: 700; /* Bold: máximo impacto para el título principal */
+  font-weight: 700;
   line-height: 1.2;
 }
 
 h2 {
   font-size: 2.8rem;
-  font-weight: 700; /* Bold: marca claramente las secciones principales */
+  font-weight: 700;
   line-height: 1.25;
 }
 
 h3 {
   font-size: 2.2rem;
-  font-weight: 600; /* SemiBold: más ligero que h2, ideal para tarjetas */
+  font-weight: 600;
   line-height: 1.3;
 }
 
 h4 {
   font-size: 1.8rem;
-  font-weight: 600; /* SemiBold: mantiene presencia sin competir con h3 */
+  font-weight: 600;
   line-height: 1.4;
 }
 
@@ -105,6 +114,8 @@ main{
     /* Empuja el form del nav a los extremos */
     align-items: center;
     /* centra los elementos */
+    flex-wrap: wrap;
+    gap: 1rem;
 }
 
 .site-footer__social {
@@ -284,5 +295,66 @@ main{
 .service-card h3 {
     margin: 0 0 1rem 0;
     color: #0f172a;
+}
+
+.services-container-all{
+    display: grid;
+    grid-template-columns: 1fr;
+    grid-template-rows: auto 1fr auto;
+    grid-template-areas: 
+        "header"
+        "main"
+        "footer";
+}
+
+.services-container-card {
+	display: grid;
+    grid-template-columns: 1fr;
+    gap: 1rem;
+}
+
+.index-container-all{
+    display: grid;
+    grid-template-columns: 1fr;
+    grid-template-rows: auto 1fr auto;
+    grid-template-areas: 
+        "header"
+        "main"
+        "footer";
+}
+
+.index-container-card {
+	display: grid;
+    grid-template-columns: 1fr;
+    gap: 1rem;
+}
+
+header {
+    grid-area: header;
+}
+
+main {
+    grid-area: main;
+}
+
+footer {
+    grid-area: footer;
+}
+
+.hero-intro__description {
+    text-align: justify;
+    hyphens: auto;
+    padding: 1rem;
+}
+
+@media (min-width: 1024px) {
+  .services-container-card {
+    grid-template-columns: repeat(3, 1fr);
+    gap: 1rem;
+  }
+  .index-container-card {
+    grid-template-columns: repeat(2, 1fr);
+    gap: 1rem;
+  }  
 }
 
